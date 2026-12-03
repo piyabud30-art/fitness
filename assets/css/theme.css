@@ -1,0 +1,15 @@
+:root{--brand:#1769aa;--brand-dark:#124e80;--ink:#172b4d;--muted:#6b7c93;--surface:#fff;--canvas:#f3f6fa}
+body{background:var(--canvas);color:var(--ink);font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif}
+.app-sidebar{width:252px;min-height:100vh;background:#123b61;color:#fff}
+.app-sidebar a{color:#d9e8f5;text-decoration:none;display:flex;gap:.75rem;padding:.72rem 1rem;border-radius:.65rem}
+.app-sidebar a:hover,.app-sidebar a.active{background:#205b8d;color:#fff}
+.brand-mark{width:38px;height:38px;border-radius:12px;background:#d9efff;color:#14588c;display:grid;place-items:center;font-weight:800}
+.main-content{min-width:0;flex:1}
+.topbar{background:#fff;border-bottom:1px solid #e7edf3}
+.stat-card,.panel{background:#fff;border:1px solid #e8eef4;border-radius:1rem;box-shadow:0 5px 20px rgba(24,55,86,.04)}
+.stat-number{font-size:1.8rem;font-weight:750;color:#164f7c}
+.btn-primary{background:var(--brand);border-color:var(--brand)}
+.btn-primary:hover{background:var(--brand-dark);border-color:var(--brand-dark)}
+.form-control,.form-select{border-color:#dbe4ed;padding:.7rem .85rem}
+.page-title{font-weight:750;letter-spacing:-.03em}
+@media(max-width:767.98px){.app-sidebar{width:76px}.app-sidebar .nav-label,.app-sidebar .brand-text{display:none}.app-sidebar a{justify-content:center}.main-content{width:calc(100% - 76px)}}

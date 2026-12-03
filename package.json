@@ -1,0 +1,14 @@
+{
+  "name": "fitness-management-system",
+  "version": "4.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "demo": "node server-demo.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "express-session": "^1.18.0",
+    "mssql": "^11.0.1"
+  }
+}

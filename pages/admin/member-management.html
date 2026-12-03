@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="th"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>จัดการสมาชิก | Fitness Hub</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+<link href="../../assets/css/theme.css" rel="stylesheet"></head>
+<body><div class="d-flex"><aside class="app-sidebar flex-shrink-0" data-sidebar></aside>
+<main class="main-content"><header class="topbar px-4 py-3 d-flex justify-content-between align-items-center"><span class="fw-semibold">จัดการสมาชิก</span><div class="d-flex align-items-center gap-3"><span class="small text-secondary" data-user-name></span><button class="btn btn-sm btn-outline-secondary" onclick="logout()">ออกจากระบบ</button></div></header>
+<div class="container-fluid p-4"><div id="page-alert" class="alert d-none"></div><div class="d-flex justify-content-between align-items-center mb-4"><div><div class="text-secondary small">P5</div><h1 class="h3 page-title mb-0">จัดการสมาชิก</h1></div></div><div class="panel p-4"><div class="d-flex justify-content-between mb-3"><h2 class="h5">สมาชิกทั้งหมด</h2><button class="btn btn-primary btn-sm" data-bs-toggle="modal" data-bs-target="#member-modal">เพิ่มสมาชิก</button></div><div class="table-responsive"><table class="table"><thead><tr><th>รหัส</th><th>ชื่อ-นามสกุล</th><th>โทรศัพท์</th><th>Email</th><th>วันสมัคร</th><th>แพ็กเกจหมดอายุ</th><th>ผู้รับสมัคร</th></tr></thead><tbody id="members-rows"></tbody></table></div></div><div class="modal fade" id="member-modal"><div class="modal-dialog"><form id="member-form" class="modal-content"><div class="modal-header"><h5>เพิ่มสมาชิก</h5><button class="btn-close" data-bs-dismiss="modal"></button></div><div class="modal-body"><div class="row g-2">
+<div class="col-6"><label class="form-label">Member ID</label><input class="form-control" name="member_id" placeholder="ว่าง = สร้างอัตโนมัติ" maxlength="6"></div>
+<div class="col-6"><label class="form-label">Phone</label><input class="form-control" name="phone" required maxlength="10" pattern="[0-9]{10}"></div>
+<div class="col-6"><label class="form-label">First name</label><input class="form-control" name="first_name" required></div>
+<div class="col-6"><label class="form-label">Last name</label><input class="form-control" name="last_name" required></div>
+<div class="col-12"><label class="form-label">Email</label><input class="form-control" type="email" name="email" required></div>
+<div class="col-6"><label class="form-label">Birth date</label><input class="form-control" type="date" name="birth_date" required></div>
+<div class="col-6"><label class="form-label">Join date</label><input class="form-control" type="date" name="join_date" required></div>
+<div class="col-6"><label class="form-label">Membership plan</label><select class="form-select" name="plan_id" id="new-member-plan" required></select></div><div class="col-6"><label class="form-label">Subscription start</label><input class="form-control" type="date" name="subscription_start" required></div>
+<div class="col-4"><label class="form-label">Payment method</label><select class="form-select" name="payment_method" required><option value="CASH">CASH</option><option value="TRANSFER">TRANSFER</option><option value="CREDIT_CARD">CREDIT_CARD</option><option value="PROMPTPAY">PROMPTPAY</option></select></div>
+<div class="col-4"><label class="form-label">Amount paid</label><input class="form-control" type="number" min="0" step="0.01" name="amount_paid" placeholder="ว่าง = ราคาแผน"></div>
+<div class="col-4"><label class="form-label">Payment date</label><input class="form-control" type="date" name="payment_date"></div>
+<div class="col-12"><label class="form-label">Temporary password</label><input class="form-control" type="password" name="password" required></div>
+</div></div><div class="modal-footer"><button type="button" class="btn btn-light" data-bs-dismiss="modal">ยกเลิก</button><button class="btn btn-primary">บันทึก</button></div></form></div></div></div></main></div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="../../assets/js/app.js"></script><script src="../../assets/js/sidebar.js"></script><script src="member-management.js"></script></body></html>
